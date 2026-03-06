@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H-SaamJR Game Landing Page</title>
+    <!-- Google Fonts for typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-decorations">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <span class="dot dot-1"></span>
+                    <span class="dot dot-2"></span>
+                    <span class="dot dot-3"></span>
+                </div>
+                <span class="company-text">COMPANY <span class="logo-highlight">LOGO</span></span>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Sign up</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container hero-container">
+
+                <!-- Left Content Area -->
+                <div class="hero-content">
+                    <div class="title-group">
+                        <h1 class="gradient-title"><H-SaamJR>
+                            </H-SaamJR>SaamJR
+                        </h1>
+                        <h2 class="sub-title">game</h2>
+                        ```
+                    </div>
+
+                    <p class="hero-description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                        nisi ut aliquip ex ea commodo consequat.
+                    </p>
+
+                    <div class="cta-group">
+                        <div class="vertical-dots">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <a href="#" class="btn-primary">Get Started Now</a>
+                    </div>
+
+                    <!-- Decorative elements left side -->
+                    <div class="decor left-decor">
+                        <div class="dots-left">
+                            <span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <span class="ring-decor"></span>
+                        <div class="circle-outline"></div>
+                    </div>
+                </div>
+
+                <!-- Right Graphic Area -->
+                <div class="hero-graphic">
+                    <!-- Decorative screens / HUD behind controller -->
+                    <div class="hud-screens">
+                        <div class="screen screen-back"></div>
+                        <div class="screen screen-front"></div>
+                    </div>
+
+                    <!-- Laser beams / dash lines connecting to pad -->
+                    <div class="laser-beams">
+                        <div class="beam beam-1"></div>
+                        <div class="beam beam-2"></div>
+                        <div class="beam beam-3"></div>
+                    </div>
+
+                    <!-- Main character / image -->
+                    <div class="controller-image-wrapper">
+                        <img src="assets/hero-image.png" alt="Gaming Controller" class="controller-img">
+                    </div>
+
+                    <!-- Decorative elements right side -->
+                    <div class="decor right-decor">
+                        <i class="fas fa-cog gear-icon"></i>
+                        <i class="fas fa-plus plus-icon"></i>
+                        <span class="small-ring"></span>
+                        <div class="dot-grid">
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="circle-filled"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const mobileBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileBtn.querySelector('i');
+            if (navMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+
+</html>
